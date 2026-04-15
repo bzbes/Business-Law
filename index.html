@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Business Law IBL — Revision Sheet</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #0f0e0c;
+    --cream: #faf7f2;
+    --accent: #c8391a;
+    --gold: #d4962a;
+    --teal: #1a7a74;
+    --steel: #2c3e50;
+    --light-bg: #f0ece4;
+    --card-bg: #ffffff;
+  }
+
+- { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+font-family: ‘DM Sans’, sans-serif;
+background: var(–cream);
+color: var(–ink);
+line-height: 1.65;
+}
+
+/* HEADER */
+header {
+background: var(–ink);
+color: var(–cream);
+padding: 3rem 2rem 2.5rem;
+text-align: center;
+position: relative;
+overflow: hidden;
+}
+header::before {
+content: ‘’;
+position: absolute; inset: 0;
+background: repeating-linear-gradient(45deg, transparent, transparent 30px, rgba(200,57,26,0.06) 30px, rgba(200,57,26,0.06) 60px);
+}
+header h1 {
+font-family: ‘Playfair Display’, serif;
+font-size: clamp(2rem, 5vw, 3.2rem);
+font-weight: 900;
+letter-spacing: -0.02em;
+position: relative;
+}
+header h1 span { color: var(–accent); }
+header p {
+margin-top: 0.6rem;
+font-size: 0.95rem;
+font-weight: 300;
+letter-spacing: 0.12em;
+text-transform: uppercase;
+color: #aaa;
+position: relative;
+}
+.badge {
+display: inline-block;
+margin-top: 1rem;
+background: var(–accent);
+color: white;
+font-size: 0.75rem;
+font-weight: 600;
+letter-spacing: 0.1em;
+text-transform: uppercase;
+padding: 0.3rem 0.9rem;
+border-radius: 2px;
+position: relative;
+}
+
+/* LAYOUT */
+main {
+max-width: 960px;
+margin: 0 auto;
+padding: 2.5rem 1.5rem 4rem;
+}
+
+/* SESSION HEADER */
+.session-title {
+font-family: ‘Playfair Display’, serif;
+font-size: 1.55rem;
+font-weight: 700;
+margin: 3rem 0 1.2rem;
+padding-bottom: 0.5rem;
+border-bottom: 3px solid var(–accent);
+display: flex;
+align-items: center;
+gap: 0.7rem;
+}
+.session-title .num {
+background: var(–accent);
+color: white;
+font-size: 0.85rem;
+padding: 0.15rem 0.6rem;
+border-radius: 2px;
+font-family: ‘DM Sans’, sans-serif;
+font-weight: 600;
+letter-spacing: 0.05em;
+text-transform: uppercase;
+}
+
+/* CARDS */
+.card {
+background: var(–card-bg);
+border-radius: 6px;
+padding: 1.4rem 1.6rem;
+margin-bottom: 1rem;
+border-left: 4px solid var(–teal);
+box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+.card.gold { border-left-color: var(–gold); }
+.card.red  { border-left-color: var(–accent); }
+.card.steel{ border-left-color: var(–steel); }
+
+.card h3 {
+font-family: ‘Playfair Display’, serif;
+font-size: 1.05rem;
+font-weight: 700;
+margin-bottom: 0.7rem;
+color: var(–steel);
+}
+
+ul.bullets {
+padding-left: 1.2rem;
+font-size: 0.92rem;
+}
+ul.bullets li { margin-bottom: 0.3rem; }
+ul.bullets li strong { color: var(–accent); }
+
+/* DEFINITION BOX */
+.def-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+gap: 0.8rem;
+margin-bottom: 1rem;
+}
+.def-box {
+background: var(–light-bg);
+border-radius: 4px;
+padding: 1rem 1.1rem;
+}
+.def-box .term {
+font-weight: 600;
+font-size: 0.85rem;
+text-transform: uppercase;
+letter-spacing: 0.07em;
+color: var(–accent);
+margin-bottom: 0.3rem;
+}
+.def-box p { font-size: 0.88rem; }
+
+/* KEY RULE */
+.rule-box {
+background: var(–steel);
+color: var(–cream);
+border-radius: 6px;
+padding: 1.1rem 1.4rem;
+margin: 0.8rem 0;
+font-size: 0.9rem;
+}
+.rule-box strong { color: var(–gold); }
+
+/* TWO COLUMNS */
+.two-col {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 0.9rem;
+margin-bottom: 1rem;
+}
+@media(max-width: 580px) { .two-col { grid-template-columns: 1fr; } }
+
+/* EXAM TIPS */
+.tip-box {
+background: linear-gradient(135deg, #fff7ec, #ffebd5);
+border: 2px solid var(–gold);
+border-radius: 6px;
+padding: 1.2rem 1.5rem;
+margin-top: 3rem;
+}
+.tip-box h2 {
+font-family: ‘Playfair Display’, serif;
+color: var(–gold);
+font-size: 1.2rem;
+margin-bottom: 0.8rem;
+}
+.tip-box ul { padding-left: 1.2rem; font-size: 0.91rem; }
+.tip-box li { margin-bottom: 0.4rem; }
+
+/* CASE HIGHLIGHT */
+.case {
+background: #f5f3ff;
+border-radius: 4px;
+border-left: 4px solid #6c5ce7;
+padding: 0.9rem 1.1rem;
+font-size: 0.88rem;
+margin-top: 0.6rem;
+}
+.case .case-title {
+font-weight: 600;
+color: #6c5ce7;
+font-size: 0.82rem;
+text-transform: uppercase;
+letter-spacing: 0.06em;
+margin-bottom: 0.25rem;
+}
+
+/* DIVIDER */
+.divider {
+height: 1px;
+background: linear-gradient(to right, var(–accent), transparent);
+margin: 0.5rem 0 1rem;
+}
+
+/* FOOTER */
+footer {
+text-align: center;
+padding: 1.5rem;
+font-size: 0.78rem;
+color: #999;
+background: var(–ink);
+color: #666;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+  <h1>Business Law <span>IBL</span></h1>
+  <p>International Business Law · Complete Revision Sheet</p>
+  <div class="badge">Sessions 1 · 2 · 3 — Exam Ready</div>
+</header>
+
+<main>
+
+  <!-- ═══════════════════════════════════════════
+       SESSION 1 — INTRO TO BUSINESS LAW
+  ═══════════════════════════════════════════ -->
+
+  <div class="session-title"><span class="num">S.1</span> Introduction to Business Law</div>
+
+  <div class="card">
+    <h3>🔑 The KEY Criterion: Usual Occupation</h3>
+    <p style="font-size:0.92rem">A legal situation falls under business law <strong>when at least one party is acting within the scope of their usual occupation</strong> (a serious activity that generates income).</p>
+    <div class="rule-box" style="margin-top:0.8rem">
+      <strong>Formula:</strong> Usual occupation = serious activity + likely to produce profit + provides for subsistence. It does NOT need to be the sole or main activity.
+    </div>
+  </div>
+
+  <div class="def-grid">
+    <div class="def-box">
+      <div class="term">Professional</div>
+      <p>Any natural or legal person (public or private) acting for purposes related to their commercial, industrial, craft, liberal or agricultural activity.</p>
+    </div>
+    <div class="def-box">
+      <div class="term">Consumer</div>
+      <p>Any <strong>natural person</strong> acting for purposes outside their commercial, industrial, craft, liberal or agricultural activity.</p>
+    </div>
+    <div class="def-box">
+      <div class="term">Non-Professional</div>
+      <p>Any <strong>legal entity</strong> not acting for professional purposes (e.g. associations, foundations, museums).</p>
+    </div>
+  </div>
+
+  <div class="card gold">
+    <h3>📋 Main Business Contracts to Know</h3>
+    <div class="two-col">
+      <ul class="bullets">
+        <li><strong>Sale</strong> — transfers ownership for a price</li>
+        <li><strong>Exchange</strong> — transfers ownership for free (thing for thing)</li>
+        <li><strong>Lease</strong> — right to use for a price</li>
+        <li><strong>Loan</strong> — right to use for free</li>
+      </ul>
+      <ul class="bullets">
+        <li><strong>Distribution contract</strong> — supplier + distributor</li>
+        <li><strong>Licence</strong> — IP right authorized for use</li>
+        <li><strong>Franchise</strong> — brand + know-how granted</li>
+        <li><strong>Joint venture / M&A</strong> — corporate strategy</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card steel">
+    <h3>⚠️ Restrictions on Entrepreneurial Freedom</h3>
+    <div class="two-col">
+      <div>
+        <p style="font-size:0.82rem;font-weight:600;text-transform:uppercase;letter-spacing:0.07em;color:var(--gold);margin-bottom:0.4rem">Legal restrictions</p>
+        <ul class="bullets">
+          <li>Criminal convictions</li>
+          <li>Incompatibility (civil servants, liberal professions)</li>
+          <li>State monopolies</li>
+          <li>Diploma or authorization required</li>
+          <li>Non-Moroccan citizens need work permit</li>
+        </ul>
+      </div>
+      <div>
+        <p style="font-size:0.82rem;font-weight:600;text-transform:uppercase;letter-spacing:0.07em;color:var(--gold);margin-bottom:0.4rem">Conventional restrictions</p>
+        <ul class="bullets">
+          <li><strong>Non-competition clause</strong> must be limited in <strong>scope + time or space</strong> (both conditions cumulative)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════
+       SESSION 2 — CONTRACTS BETWEEN PROFESSIONALS
+  ═══════════════════════════════════════════ -->
+
+  <div class="session-title"><span class="num">S.2</span> Contracts Between Professionals</div>
+
+  <div class="card">
+    <h3>📜 Rules Specific to Business Contracts</h3>
+    <div class="two-col">
+      <div>
+        <p style="font-size:0.82rem;font-weight:600;color:var(--teal);margin-bottom:0.4rem">FORMATION</p>
+        <ul class="bullets">
+          <li>Formed by simple meeting of <strong>offer + acceptance</strong></li>
+          <li>Silence may constitute <strong>acceptance</strong></li>
+          <li>Can be concluded <strong>orally</strong></li>
+          <li>Proven by <strong>any means</strong> against a professional</li>
+          <li>May include <strong>liability limitation clauses</strong></li>
+          <li>Negotiations are <strong>confidential</strong>; abrupt breakdown is sanctioned</li>
+        </ul>
+      </div>
+      <div>
+        <p style="font-size:0.82rem;font-weight:600;color:var(--teal);margin-bottom:0.4rem">PERFORMANCE & DISPUTES</p>
+        <ul class="bullets">
+          <li>Unilateral termination → requires <strong>notice period</strong> or damages</li>
+          <li>Competent court: <strong>commercial court of defendant's domicile</strong></li>
+          <li>Can include <strong>arbitration clauses</strong></li>
+          <li>Can include <strong>jurisdiction clauses</strong></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="card gold">
+    <h3>⚖️ Usage vs. Custom in Business Law</h3>
+    <div class="two-col">
+      <div class="def-box">
+        <div class="term">Usage</div>
+        <p>Constant & repeated practice — <strong>NOT binding</strong>, suppletive value only. Can be contrary to the law if parties don't exclude it.</p>
+        <div class="case"><div class="case-title">Example</div>Carrier's liability limited per kg of goods transported.</div>
+      </div>
+      <div class="def-box">
+        <div class="term">Custom</div>
+        <p>Unwritten rule — <strong>general, constant, long-standing, accepted.</strong> Binding; may override the law. Must not conflict with mandatory law.</p>
+        <div class="case"><div class="case-title">Example</div>General average in marine insurance: all parties contribute proportionally when part of cargo is sacrificed.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card red">
+    <h3>🏛️ Competition Law: Dominant Position</h3>
+    <p style="font-size:0.91rem;margin-bottom:0.7rem">A dominant position is <strong>not forbidden</strong> — abusing it is. <em>(Article 102 TFEU)</em></p>
+    <ul class="bullets">
+      <li>Imposing unfair prices or trading conditions</li>
+      <li>Limiting production/markets/technical development</li>
+      <li>Applying unequal conditions to equivalent services</li>
+      <li>Tying contracts (forcing purchase of unrelated services)</li>
+    </ul>
+    <div class="case">
+      <div class="case-title">📌 Key Case — Google Shopping (2017)</div>
+      Google (90% search market share in EU) favoured its own Google Shopping service in results → fined <strong>€2.42 billion</strong>. Appeal upheld in 2021. Led to the <strong>Digital Markets Act (DMA)</strong>.
+    </div>
+  </div>
+
+  <div class="card steel">
+    <h3>🚫 Anti-Competitive Agreements (Article 101 TFEU)</h3>
+    <ul class="bullets">
+      <li>Price fixing (directly or indirectly)</li>
+      <li>Limiting production, markets, or technical development</li>
+      <li>Market or supply sharing</li>
+      <li>Applying unequal conditions (placing partners at a disadvantage)</li>
+      <li>Tied sales</li>
+    </ul>
+    <div class="rule-box" style="margin-top:0.8rem">
+      <strong>Sanctions:</strong> Fine up to <strong>10% of worldwide annual turnover</strong> + contract is <strong>null and void</strong>. Leniency programmes available for cooperating firms.
+    </div>
+    <div class="case">
+      <div class="case-title">📌 Key Case — Truck Cartel (1997–2011)</div>
+      DAF, Iveco, MAN, Mercedes, Volvo/Renault, Scania — price manipulation + delayed emission tech + passing costs to buyers. One of the largest EU cartel fines.
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>📊 Significant Imbalance (B2B)</h3>
+    <p style="font-size:0.92rem">The Commercial Code prohibits obtaining an advantage with <strong>no consideration or manifestly disproportionate consideration</strong>, or imposing obligations creating a <strong>significant imbalance</strong> between professional parties. Also prohibits <strong>abrupt breach</strong> of an established commercial relationship without prior written notice.</p>
+  </div>
+
+  <!-- ═══════════════════════════════════════════
+       SESSION 3 — PROFESSIONALS & CONSUMERS
+  ═══════════════════════════════════════════ -->
+
+  <div class="session-title"><span class="num">S.3</span> Contracts Between Professionals & Consumers</div>
+
+  <div class="card">
+    <h3>🧭 Why Consumer Law Exists</h3>
+    <p style="font-size:0.92rem">The law recognises an inherent <strong>imbalance in favour of professionals</strong> (information asymmetry). Consumer law aims to <strong>restore balance</strong> — at contract formation AND during performance.</p>
+  </div>
+
+  <div class="card teal" style="border-left-color:var(--teal)">
+    <h3>📌 Professional Obligations Toward Consumers</h3>
+    <div class="two-col">
+      <div>
+        <p style="font-size:0.82rem;font-weight:600;color:var(--teal);margin-bottom:0.4rem">PRE-CONTRACTUAL INFO</p>
+        <ul class="bullets">
+          <li>Essential characteristics of good/service</li>
+          <li>Price or equivalent benefit</li>
+          <li>Delivery date or period</li>
+          <li>Professional's identity & contact details</li>
+          <li>Legal warranties info</li>
+        </ul>
+      </div>
+      <div>
+        <p style="font-size:0.82rem;font-weight:600;color:var(--teal);margin-bottom:0.4rem">COOLING-OFF & WITHDRAWAL</p>
+        <ul class="bullets">
+          <li><strong>Cooling-off period:</strong> 15 days before definite commitment (distance / canvassing contracts)</li>
+          <li><strong>Withdrawal period:</strong> 15 days to withdraw without justification</li>
+          <li><strong>Exceptions:</strong> personalised goods, hygiene goods</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="card gold">
+    <h3>🛡️ Legal Warranties for Consumers</h3>
+    <ul class="bullets">
+      <li><strong>Obligation to sell:</strong> professional cannot refuse to sell without legitimate reason</li>
+      <li><strong>General safety obligation:</strong> goods/services must be safe under normal use</li>
+      <li><strong>Legal warranty of conformity:</strong> delivered goods must conform to contract</li>
+    </ul>
+    <div class="rule-box" style="margin-top:0.8rem">
+      <strong>Dispute rules:</strong> Professional must sue in the consumer's place of residence. Consumer can choose the most favourable court (civil or commercial). Penalties: civil (damages, cancellation) + criminal (fines, imprisonment).
+    </div>
+  </div>
+
+  <div class="card red">
+    <h3>❌ Unfair Contract Terms (Adhesion contracts only)</h3>
+    <ul class="bullets">
+      <li>A term is unfair if it creates a <strong>significant imbalance</strong> between the parties' rights and obligations to the detriment of the consumer/non-professional</li>
+      <li>Assessed at the <strong>time of conclusion</strong> and in light of all contract clauses</li>
+      <li>Does NOT concern the <strong>main object</strong> of the contract or the price (if clearly drafted)</li>
+      <li>Unfair terms are deemed <strong>unwritten</strong> = inapplicable</li>
+    </ul>
+    <div class="case" style="margin-top:0.8rem">
+      <div class="case-title">Classic examples of unfair terms</div>
+      Excluding liability for product defects even for gross negligence · 50% penalty for early termination · Operator can change rates without notice or right to exit · 15-day limit to dispute a bill · Mandatory arbitration at consumer's cost excluding court access
+    </div>
+  </div>
+
+  <div class="card steel">
+    <h3>🚨 Unfair Commercial Practices</h3>
+    <p style="font-size:0.88rem;margin-bottom:0.7rem">A practice is unfair if it is <em>contrary to professional diligence</em> and <em>materially alters the economic behaviour</em> of a normally informed, reasonably observant consumer.</p>
+    <div class="two-col">
+      <div>
+        <p style="font-size:0.82rem;font-weight:600;color:#e74c3c;margin-bottom:0.4rem">AGGRESSIVE PRACTICES</p>
+        <ul class="bullets">
+          <li>Blocking consumer from leaving premises</li>
+          <li>Ignoring consumer's request to leave their home</li>
+          <li>Repeated unwanted solicitations (phone, email, fax)</li>
+          <li>Targeting children in ads to buy or pressure parents</li>
+          <li>Threatening professional's livelihood</li>
+          <li>False impression of winning a prize</li>
+        </ul>
+      </div>
+      <div>
+        <p style="font-size:0.82rem;font-weight:600;color:#e74c3c;margin-bottom:0.4rem">MISLEADING PRACTICES</p>
+        <ul class="bullets">
+          <li>False price claims</li>
+          <li>Misrepresenting essential characteristics</li>
+          <li>Claiming properties the product doesn't have</li>
+          <li>Misrepresenting a product as free</li>
+          <li>Concealing essential info for decision-making</li>
+          <li>False claims on origin or manufacturing process</li>
+          <li><strong>Intent not required</strong> — carelessness is enough</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>📢 Advertising Law — 3 Key Concepts</h3>
+    <p style="font-size:0.88rem;margin-bottom:0.8rem">Advertising = any means of info enabling a potential customer to form an opinion on the results to be expected. Medium is irrelevant.</p>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0.8rem">
+      <div class="def-box" style="border-left:3px solid var(--accent)">
+        <div class="term" style="color:var(--accent)">1. False/Misleading Advertising</div>
+        <p>Professional disseminates misleading info about products, services, commitments or abilities to win customers. Active form of deceptive marketing.</p>
+        <div class="case"><div class="case-title">Example</div>Samsung Galaxy S7 ads claiming "water resistant" when use in water voided warranty → sanctioned in Australia.</div>
+      </div>
+      <div class="def-box" style="border-left:3px solid #6c5ce7">
+        <div class="term" style="color:#6c5ce7">2. Denigration</div>
+        <p>Criticising or discrediting a competitor to divert customers — <strong>prohibited</strong> as unfair competition. Based on good faith principles.</p>
+        <p style="margin-top:0.4rem;font-size:0.84rem"><strong>Comparative advertising is lawful only if:</strong> objective & verifiable · fair · not misleading · non-denigrating · relates to comparable goods.</p>
+      </div>
+      <div class="def-box" style="border-left:3px solid var(--teal)">
+        <div class="term" style="color:var(--teal)">3. Parasitism</div>
+        <p>One economic agent follows another's footsteps to profit from their efforts and know-how <strong>at no cost</strong> — exploiting someone else's reputation or investments.</p>
+        <div class="case"><div class="case-title">Key Case</div>ECJ, 18 June 2009 — L'Oréal v Bellure: perfume "dupes" constituted parasitism even under comparative advertising.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- EXAM TIPS -->
+
+  <div class="tip-box">
+    <h2>⭐ Exam Strategy — What to Focus On</h2>
+    <ul>
+      <li><strong>Always identify who the parties are</strong> (professional / consumer / non-professional) — this determines which rules apply.</li>
+      <li><strong>Usual occupation = the core criterion</strong> of business law. Learn the definition precisely.</li>
+      <li><strong>Know the 3 definitions</strong> (professional, consumer, non-professional) — they are tested constantly.</li>
+      <li><strong>Unfair terms</strong>: only in adhesion contracts. The term must create a <em>significant imbalance</em>. Does NOT apply to the main object/price if clearly worded.</li>
+      <li><strong>Usage vs Custom</strong>: usage is NOT binding (suppletive) — custom IS binding. Know both examples.</li>
+      <li><strong>Competition law cases</strong>: Google Shopping (dominant position abuse) + Truck Cartel (anti-competitive agreement). Know the article numbers: Art. 101 TFEU (cartels), Art. 102 TFEU (dominant position).</li>
+      <li><strong>Aggressive vs misleading practices</strong>: intent is NOT required for misleading practices. Know at least 3 examples of each.</li>
+      <li><strong>Advertising</strong>: know the 3 types (false/misleading, denigration, parasitism) + what makes comparative advertising lawful.</li>
+      <li>For case studies: <strong>qualify the facts → identify the rule → apply → conclude.</strong></li>
+    </ul>
+  </div>
+
+</main>
+
+<footer>Business Law IBL · Revision Sheet · Sessions 1–3</footer>
+
+</body>
+</html>
